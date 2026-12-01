@@ -11,5 +11,6 @@ public enum RefundStatus {
     REFUNDED,
     PARTIALLY_REFUNDED,
     SETTLED,
-    AUTH_EXPIRED
+    AUTH_EXPIRED,
+    PENDING
 }
